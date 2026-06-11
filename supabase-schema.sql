@@ -234,4 +234,4 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON public.contact_messages TO authenticated
 --  initials — 2–3 letters displayed inside the avatar circle
 -- ================================================================
 INSERT INTO public.authors (name, initials, color, role, bio) VALUES
-  ('Grace Apenda', 'GA', '#c04a1a', 'Paediatric Pharmacist', 'Pharmacist at Port Moresby General Hospital.');
+  ('Jessy Apenda', 'JA', '#1a4a7a', 'Aspiring Cyber Security Professional', 'Aspiring Cyber Security, Network Engineer & Blogger based in Papua New Guinea. Writing on technology, cybersecurity, networking, and everyday life.');
